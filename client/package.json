@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@vscode/extension-telemetry": "^1.5.2",
-    "minimatch": "^10.2.6",
+    "minimatch": "^11.0.10",
     "vscode-languageclient": "^10.1.2",
     "tslib": "^2.8.1"
   },

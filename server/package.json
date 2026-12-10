@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@babel/parser": "^7.29.9",
-    "minimatch": "^10.2.6",
+    "minimatch": "^11.0.10",
     "vscode-css-languageservice": "^6.3.10",
     "vscode-html-languageservice": "^5.6.2",
     "vscode-languageserver": "^10.1.2",
